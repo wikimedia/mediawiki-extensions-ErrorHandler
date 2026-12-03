@@ -1,8 +1,10 @@
 {
 	"@metadata": {
 		"authors": [
-			"Nayvik"
+			"Nayvik",
+			"Srf123"
 		]
 	},
+	"errorhandler-errors": "ದೋಷಗಳು:",
 	"errorhandler-error-warning": "ಎಚ್ಚರಿಕೆ"
 }
